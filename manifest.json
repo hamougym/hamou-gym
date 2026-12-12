@@ -3,8 +3,8 @@
   "short_name": "حمو جيم",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#fdfcfb",
-  "theme_color": "#191416",
+  "background_color": "#12100f",
+  "theme_color": "#12100f",
   "icons": [
     {
       "src": "./icon.webp",
