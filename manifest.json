@@ -1,0 +1,16 @@
+{
+  "name": "حمو جيم",
+  "short_name": "حمو جيم",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fdfcfb",
+  "theme_color": "#191416",
+  "icons": [
+    {
+      "src": "./icon.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
